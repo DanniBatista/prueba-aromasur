@@ -1,0 +1,12 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+
+# Variables de entorno y secretos (NUNCA subir)
+.env
+.env.local
+
+# Compilados y archivos temporales del sistema
+dist/
+build/
+.DS_Store
+Thumbs.db
